@@ -3,7 +3,7 @@
 > One command to detect, select, and install the correct [flash-attn](https://github.com/Dao-AILab/flash-attention) wheel for your environment.
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![License: BSD-3](https://img.shields.io/badge/license-BSD--3-green.svg)](LICENSE)
+[![License: BSD-3](https://img.shields.io/badge/license-BSD--3-green.svg)](pyproject.toml)
 
 ---
 
